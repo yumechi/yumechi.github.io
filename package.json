@@ -43,7 +43,7 @@
     "textlint-rule-prh": "^6.1.1",
     "textlint-rule-spellcheck-tech-word": "^5.0.0",
     "textlint-rule-terminology": "^5.2.16",
-    "typescript": "~6.0.3"
+    "typescript": "~7.1.2"
   },
   "browserslist": {
     "production": [
